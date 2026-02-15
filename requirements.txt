@@ -1,0 +1,12 @@
+# Airflow dependency constraints for reproducible installs on Python 3.12
+--constraint https://raw.githubusercontent.com/apache/airflow/constraints-2.10.5/constraints-3.12.txt
+
+# Core orchestration
+apache-airflow==2.10.5
+
+# Providers used by .shared ingestion code
+apache-airflow-providers-google
+apache-airflow-providers-postgres
+
+# Imported directly in code
+pyparsing
